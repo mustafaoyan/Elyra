@@ -1,7 +1,7 @@
-from elyra.ai.analyst import EvidenceAnalyst
-from elyra.ai.features import FeatureVector
-from elyra.ai.model import OnDeviceModel
-from elyra.ai.runtime import recommendation_from_model
+from elyra_ai.runtime.analyst import EvidenceAnalyst
+from elyra_ai.runtime.features import FeatureVector
+from elyra_ai.runtime.model import OnDeviceModel
+from elyra_ai.runtime.runtime import recommendation_from_model
 
 
 def test_analyst_returns_structured_non_authoritative_summary():

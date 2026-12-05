@@ -1,5 +1,5 @@
-from elyra.ai.evaluation import evaluate_binary_predictions
-from elyra.ai.training import train_linear_baseline
+from elyra_ai.runtime.evaluation import evaluate_binary_predictions
+from elyra_ai.runtime.training import train_linear_baseline
 
 
 def test_training_returns_disabled_experiment_manifest():

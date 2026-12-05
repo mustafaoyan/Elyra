@@ -1,8 +1,7 @@
 """Public AI package entry point.
 
-The implementation remains in ``elyra.ai`` during the compatibility
-migration. This namespace gives new callers a stable AI-owned import path
-without breaking the existing Linux and Windows packages.
+The implementation now lives under ``elyra_ai.runtime``. Linux and Windows
+integrations will be reconnected after the AI-focused development phase.
 """
 
 from __future__ import annotations

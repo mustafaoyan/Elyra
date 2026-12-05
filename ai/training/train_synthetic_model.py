@@ -13,8 +13,8 @@ from pathlib import Path
 from statistics import mean, pstdev
 from typing import Any
 
-from elyra.ai.evaluation import evaluate_binary_predictions
-from elyra.ai.training import train_linear_baseline
+from elyra_ai.runtime.evaluation import evaluate_binary_predictions
+from elyra_ai.runtime.training import train_linear_baseline
 
 FEATURE_NAMES = (
     "whole_file_entropy",
@@ -114,8 +114,8 @@ def train(input_path: Path, output_path: Path, report_path: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True, help="synthetic_samples.jsonl")
-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "elyra.ai/models/artifacts/elyra-linear-synthetic-v1.json")
-    parser.add_argument("--report", type=Path, default=REPO_ROOT / "elyra.ai/reports/synthetic-training-v1.json")
+parser.add_argument("--output", type=Path, default=REPO_ROOT / "ai/models/artifacts/elyra-linear-synthetic-v1.json")
+parser.add_argument("--report", type=Path, default=REPO_ROOT / "ai/reports/synthetic-training-v1.json")
     args = parser.parse_args()
     train(args.input, args.output, args.report)
 

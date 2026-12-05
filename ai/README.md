@@ -11,8 +11,8 @@ silme burada da yasaktır.
 - `experiments/`: yalnızca yasal/sentetik veriyle tekrarlanabilir deney kayıtları.
 - `reports/`: ölçüm ve kalibrasyon çıktıları.
 
-Çalıştırılabilir Python kodu `elyra-engine/src/elyra/ai/` altındadır; Python paket
-adlarında nokta kullanılamadığı için bu ayrım kasıtlıdır.
+Çalıştırılabilir Python kodu `src/elyra_ai/runtime/` altındadır. Linux ve
+Windows entegrasyonları AI geliştirme aşamasından sonra yeniden kurulacaktır.
 
 ## Aşamalar
 
