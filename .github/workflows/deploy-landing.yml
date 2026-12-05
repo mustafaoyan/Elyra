@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "landing/**"
+      - "website/**"
       - ".github/workflows/deploy-landing.yml"
   workflow_dispatch:
 
@@ -31,7 +31,7 @@ jobs:
       - name: Upload static landing page
         uses: actions/upload-pages-artifact@v3
         with:
-          path: landing
+          path: website
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -11,7 +11,7 @@ The landing page detects Windows or Linux and selects the matching installer
 or package. It is published by the repository's GitHub Pages workflow after a
 successful `main`-branch deployment. Before promoting it publicly, publish the
 signed Windows installer and Linux package with SHA-256 checksums, then update
-[`landing/assets/js/download-config.js`](landing/assets/js/download-config.js)
+[`website/assets/js/download-config.js`](website/assets/js/download-config.js)
 with the actual GitHub Release asset names. The committed links are deliberately
 versioned placeholders until those assets exist.
 
@@ -42,7 +42,7 @@ linux/            Linux product entry point and platform handoff
 windows/          Windows product entry point and platform handoff
 ai/               AI/ML data, models, reports and AI handoff
 elyra-engine/     Transitional shared runtime, tests and packaging
-landing/          Static deployment site with OS-aware download routing
+website/          Static deployment site with OS-aware download routing
 .github/archived/ Historical installation and report material
 ```
 
