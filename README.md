@@ -2,7 +2,7 @@
 
 ## 🌐 Live Deployment & Download
 
-**AI devam noktası:** [AI.md](AI.md) — başka bir AI’ın projeyi aynı yerden
+**AI devam noktası:** [AI.md](ai/AI.md) — başka bir AI’ın projeyi aynı yerden
 devam ettirmesi için güncel durum, Windows handoff ve Linux başlangıç noktası.
 
 **Landing page:** [https://mustafaoyan.github.io/Elyra/](https://mustafaoyan.github.io/Elyra/)
@@ -33,15 +33,17 @@ signal, never proof of malware by itself.
 
 ## Repository layout
 
-The complete development plan and current gates are tracked in [AI.md](AI.md).
+The complete development plan and current gates are tracked in [AI.md](ai/AI.md).
 Windows work is paused; Linux implementation starts only after the user says
 “başla”.
 
 ```text
-elyra-engine/     Core Python engine, desktop GUI, tests, packaging and docs
-landing/              Static deployment site with OS-aware download routing
-kurulum/              Existing Debian package and installation material
-AI.md                 Complete AI handoff, standards, history and continuation instructions
+linux/            Linux product entry point and platform handoff
+windows/          Windows product entry point and platform handoff
+ai/               AI/ML data, models, reports and AI handoff
+elyra-engine/     Transitional shared runtime, tests and packaging
+landing/          Static deployment site with OS-aware download routing
+.github/archived/ Historical installation and report material
 ```
 
 ## Phase 1: shared local static analysis
