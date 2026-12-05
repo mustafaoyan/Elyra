@@ -70,8 +70,8 @@ Linux sensörleri ortak `core` sözleşmelerine bağlanacaktır.
 
 - `ai/docs/core-migration/`
 - `.github/archived/elyra-engine/src/elyra/analyzer/`
-- `.github/archived/elyra-engine/src/elyra/monitor/ebpf/`
-- `.github/archived/elyra-engine/src/elyra/monitor/fanotify/`
+- `src/elyra_linux/monitor/ebpf/`
+- `src/elyra_linux/monitor/fanotify/`
 - `scripts/build_pardus_deb.sh`
 - `scripts/build_portable_linux_bundle.sh`
 - `docs/stage8_fanotify.md`

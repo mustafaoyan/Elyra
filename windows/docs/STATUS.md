@@ -69,7 +69,7 @@ kullanmayacak; ortak `core` sözleşmelerini ve AI olay protokolünü kullanacak
 ## Ana kod konumları
 
 - `ai/src/elyra_ai/runtime/assistant_gui.py`
-- `.github/archived/elyra-engine/src/elyra/monitor/windows/`
-- `.github/archived/elyra-engine/packaging/windows/`
+- `src/elyra_windows/monitor/`
+- `packaging/`
 - `.github/archived/elyra-engine/tests/integration/test_windows_static_pipeline_native.py`
 - `.github/workflows/linux-release.yml`
