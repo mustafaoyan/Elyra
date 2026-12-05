@@ -1,7 +1,7 @@
 {
-  "model_id": "qwen2.5-1.5b-instruct",
+  "model_id": "qwen3.5-9b-instruct-q4_k_m",
   "model_path": "~/.elyra/models/chat/model.gguf",
-  "context_size": 4096,
+  "context_size": 8192,
   "temperature": 0.2,
   "max_tokens": 512,
   "gpu_layers": -1,

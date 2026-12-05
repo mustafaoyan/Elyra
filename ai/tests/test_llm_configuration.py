@@ -32,4 +32,4 @@ def test_chat_engine_delegates_to_provider_adapter(tmp_path):
     adapter = FakeAdapter()
     engine = LocalChatEngine(model, adapter=adapter)
     assert engine.respond("Merhaba") == "local response"
-    assert adapter.config.model_id == "qwen2.5-1.5b-instruct"
+    assert adapter.config.model_id == "qwen3.5-9b-instruct-q4_k_m"
