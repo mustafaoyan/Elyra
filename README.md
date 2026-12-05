@@ -41,6 +41,7 @@ Windows work is paused; Linux implementation starts only after the user says
 linux/            Linux product entry point and platform handoff
 windows/          Windows product entry point and platform handoff
 ai/               AI/ML data, models, reports and AI handoff
+core/             Shared engine contracts and migration map
 elyra-engine/     Transitional shared runtime, tests and packaging
 website/          Static deployment site with OS-aware download routing
 .github/archived/ Historical installation and report material
