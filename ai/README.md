@@ -45,4 +45,4 @@ elyra-ai --evidence ./evidence.json
 
 İlk sürüm kanıtla sınırlıdır; dosya çalıştırmaz, karantina politikası değiştirmez
 ve buluta veri göndermez. Çalışan kaynak kodun tek kopyası
-`../elyra-engine/src/elyra/ai/` altında tutulur.
+`src/elyra_ai/runtime/` altında tutulur.
