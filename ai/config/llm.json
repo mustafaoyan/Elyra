@@ -1,0 +1,9 @@
+{
+  "model_id": "qwen2.5-1.5b-instruct",
+  "model_path": "~/.elyra/models/chat/model.gguf",
+  "context_size": 4096,
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "gpu_layers": -1,
+  "chat_format": null
+}

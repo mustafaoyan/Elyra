@@ -21,6 +21,12 @@ Windows entegrasyonları AI geliştirme aşamasından sonra yeniden kurulacaktı
 
 Model sonucu tek başına karantina/silme veya kernel kararı veremez. Model yokluğu,
 bozuk manifest veya zaman aşımı `UNAVAILABLE`/`INCONCLUSIVE` olarak raporlanır.
+
+## LLM model abstraction
+
+LLM seçimi `config/llm.json` ile yapılır. Runtime, `LlmAdapter` sözleşmesini
+kullanır; GGUF için `LlamaCppAdapter` varsayılandır. Başka bir yerel backend’e
+geçmek için güvenlik motorunu değiştirmek yerine yeni bir adapter eklenir.
 ## Kurulabilir AI asistanı
 
 Elyra'nın sohbet katmanı doğrudan uygulamanın içine bağlanır. Ollama, harici
