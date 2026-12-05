@@ -7,3 +7,14 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+
+# Local AI artifacts: keep source/config/reports in Git, never large weights.
+ai/local/
+ai/checkpoints/
+ai/runs/
+ai/outputs/
+ai/models/**/*.gguf
+ai/models/**/*.safetensors
+ai/models/**/*.bin
+ai/models/**/*.pt
+ai/models/**/*.pth

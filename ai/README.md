@@ -27,6 +27,10 @@ bozuk manifest veya zaman aşımı `UNAVAILABLE`/`INCONCLUSIVE` olarak raporlan�
 LLM seçimi `config/llm.json` ile yapılır. Runtime, `LlmAdapter` sözleşmesini
 kullanır; GGUF için `LlamaCppAdapter` varsayılandır. Başka bir yerel backend’e
 geçmek için güvenlik motorunu değiştirmek yerine yeni bir adapter eklenir.
+
+AI model çalıştırma ve eğitim süreci yerel-first’tir. Ayrıntılı klasör, GPU,
+checkpoint ve GitHub paylaşım kuralları için [`LOCAL_DEVELOPMENT.md`](LOCAL_DEVELOPMENT.md)
+dosyasına bakın.
 ## Kurulabilir AI asistanı
 
 Elyra'nın sohbet katmanı doğrudan uygulamanın içine bağlanır. Ollama, harici
